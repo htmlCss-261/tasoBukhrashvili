@@ -1,0 +1,282 @@
+body {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1E2A3A;
+    position: relative;
+}
+
+.Logo {
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    left: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.menuLinks a {
+    color: #F3E6D0;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 25px 15px;
+    display: inline-block;
+}
+
+.menuLinks a:hover {
+    background-color: #D9472B;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.grouplessonPics {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.grouplessonPics img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15%;
+}
+
+h1, h2 {
+    color: #1E2A3A;
+    font-size: 24px;
+    text-align: center;
+    margin: 30px;
+}
+
+p {
+    text-align: center;
+    margin: 25px 250px 0 250px;
+}
+
+
+table, th, td {
+    border: 1px solid #5B7FA8;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 40px auto;
+}
+
+th {
+    background-color: #1E2A3A;
+    color: #F3E6D0;
+}
+
+td {
+    background-color: #F3E6D0;
+}
+
+td:hover {
+    background-color: #D9472B;
+    color: white;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.green {
+    color: green;
+    font-weight: bold;
+}
+
+.blue {
+    color: #1f6fd1;
+    font-weight: bold;
+}
+
+.red {
+    color: #D9472B;
+    font-weight: bold;
+}
+
+.black {
+    color: black;
+    font-weight: bold;
+}
+
+th, td {
+    padding: 10px;
+}
+
+.instructorPics {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.instructorPics img {
+    width: 290px;
+    height: 290px;
+    object-fit: cover;
+    border-radius: 15%;
+}
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    background-color: #1E2A3A;
+    color: #F3E6D0;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+.footerColumn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.footerColumn h3 {
+    letter-spacing: 1px;
+    border: none;
+}
+
+.footerColumn a {
+    color: #F3E6D0;
+    text-decoration: none;
+}
+
+.footerColumn a:hover {
+    color: #F2BC5A;
+}
+
+.footerColumn input {
+    width: 200px;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.footerColumn button {
+    padding: 12px 30px;
+    background-color: transparent;
+    color: #F3E6D0;
+    border: 2px solid #F3E6D0;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.footerColumn button:hover {
+    background-color: #D9472B;
+    border-color: #D9472B;
+} 
+
+.footerColumn p {
+    margin: 0 auto;
+}
+
+.commentBox {
+    display: flex;
+    gap: 25px;
+    background-color: white;
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 10px;
+    border: 6px solid #1E2A3A;
+}
+
+.avatar {
+    font-size: 90px;
+    color: #1E2A3A;
+}
+
+.commentBox h3 {
+    margin: 0px 0px 10px 0px;
+    color: #1E2A3A;
+    font-size: 24px;
+}
+
+.stars i {
+    color: #D9472B;
+    font-size: 22px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.stars i:hover {
+    color: #F2BC5A;
+}
+
+.commentContent {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+textarea {
+    height: 120px;
+    padding: 12px;
+    border: 1px solid #5B7FA8;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+textarea:focus {
+    border-color: #D9472B;
+    outline: none;
+}
+
+.commentBtns {
+    display: flex;
+    justify-content: space-between;
+}
+
+.commentBtns button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+.cancelBtn {
+    background-color: #D9472B;
+}
+
+.sendBtn {
+    background-color: #5B7FA8;
+}
+
+.commentBtns button:hover {
+    transform: scale(1.05);
+}
+
+.socialMedia {
+    position: fixed;
+    left: 0;
+    top: 300px;
+    display: flex;
+    flex-direction: column;
+    z-index: 300;
+}
+
+.socialMedia a {
+    background-color: #1E2A3A;
+    color: #F2BC5A;
+    font-size: 26px;
+    padding: 15px;
+}
+
+.socialMedia a:hover {
+    background-color: #D9472B;
+}

@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap'); 
+
+.siteTitle {
+    font-family: "Tangerine", cursive;
+    text-align: center;
+    font-weight: 700;
+    color: #35261E;
+    border: 4px dotted #a07a65;
+    background-color: #f78b50;
+}
+
+.Images {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.Images img {
+    width: 30%;
+    height: 250px;
+    object-fit: cover;
+}
+
+table, th, td {
+    border: 1px dashed #35261E;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+td, th {
+    text-align: center;
+    padding: 10px;
+}
+
+th {
+    background-color: #a07a65;
+}
+
+td {
+    background-color: #f78b50;
+}
+
+button {
+    background-color: #f78b50;
+    border: 1px solid #f78b50;
+    border-radius: 15%;
+}
+
+input {
+    background-color: white;
+    border: 1px solid #f78b50;
+    padding: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+}
