@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Risque&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Andada+Pro:ital,wght@0,400..840;1,400..840&display=swap');
+
+
+body {
+    background-color: #FAFAF7;
+}
+
+h1 {
+    font-family: "Risque", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #123A6B;
+    font-size: 28px;
+    text-shadow: 10px 7px 10px #B8893B;
+    text-align: center;
+}
+
+.Images {
+    display: flex;
+    justify-content: center;
+    margin: 30px auto;
+    gap: 30px;
+}
+
+.Images img {
+    width: 320px;
+    height: 240px;
+    object-fit: cover;
+    border: 2px solid #F3E9D2;
+    border-radius: 15%;
+    transition: transform 0.4s ease;
+}
+
+.Images img:hover {
+    transform: scale(1.1) rotate(20deg);
+}
+
+.firstTxt {
+    font-family: "Andada Pro", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 18px;
+    margin: 20px 100px 20px 100px;
+    text-align: center;
+    border: 2px solid #0E1F33;
+    background-color: #FFFDF8;
+    padding: 20px;
+    color: #1F3A5F;
+}
+
+.animatedTxt {
+    font-family: "Andada Pro", serif;
+    font-optical-sizing: normal;
+    font-style: normal;
+    font-size: 20px;
+    background-color: #E6D3A3;
+    color: #123A6B;
+    padding: 10px 0;
+    margin: 40px 0;
+    text-align: center;
+    overflow: hidden;
+}
+
+.animatedTxt span {
+    display: inline-block;
+    animation: runningLine 15s linear infinite;
+}
+
+@keyframes runningLine {
+    from {
+        transform: translateX(100vw);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+.divTxt {
+    text-align: center;
+    font-family: "Andada Pro", serif;
+    display: flex;
+    flex-direction: column;
+    background-color: #F3E9D2;
+    width: 500px;
+    height: 220px;
+    margin: 40px auto;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 30px;
+}
+
+.divTxt h3 {
+    margin: 0 0 10px 0;
+    color: #123A6B;
+}
+
+.divTxt p {
+    margin: 0;
+    font-size: 16px;
+    color: #1F3A5F;
+}
+
+.divTxt i {
+    color: #3D7CC9;
+}
+
+.tablesWrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin: 40px 60px;
+    font-family: "Andada Pro", serif;
+}
+
+
+
+th, td {
+    border: 1px solid #123A6B;
+}
+
+th {
+    background-color: #123A6B;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    background-color: #F4F1EA;
+    color: #1F3A5F;
+    padding: 10px;
+}
+
+.tableBox {
+    width: 48%;
+}
+
+.tableBox h3 {
+    color: #123A6B;
+    text-align: center;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.footer {
+    background-color: #123A6B;
+    color: #FAFAF7;
+    font-family: "Andada Pro", serif;
+    margin-top: 60px;
+}
+
+.footer a {
+    color: #FAFAF7;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #E6D3A3;
+}
+
+.footerTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    border-bottom: 1px solid #3D7CC9;
+}
+
+.footerLogo {
+    font-size: 22px;
+    margin: 0;
+}
+
+.footerSocial {
+    display: flex;
+    gap: 15px;
+    font-size: 22px;
+}
+
+.footerColumns {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 60px;
+}
+
+.footerColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footerColumn h4 {
+    margin: 0 0 5px 0;
+}
+
+.footerColumn input {
+    padding: 10px;
+    border: 1px solid #FAFAF7;
+    border-radius: 5px;
+}
+
+.footerColumn button {
+    padding: 10px;
+    background-color: #E6D3A3;
+    color: #123A6B;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.footerColumn button:hover {
+    background-color: #F3E9D2;
+}
