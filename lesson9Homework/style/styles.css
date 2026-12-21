@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Chelsea+Market&display=swap');
+
+body {
+    background-color: #F6EEE4;
+    color: #5C3A2E;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Header ===== */
+header {
+    background-color: #2B1D16;
+}
+
+.headerContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    font-family: "Chelsea Market", system-ui;
+    font-size: 24px;
+    margin-left: 20px;
+    color: #F6EEE4;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    margin-right: 20px;
+    border: 1px solid #D98E5A;
+    padding: 8px;
+    border-radius: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #F6EEE4;
+    padding: 6px 12px;
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #B5532E;
+}
+
+.headerImages {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.headerImages img {
+    height: 280px;
+    border-radius: 15px;
+    transition: transform 0.4s ease;
+}
+
+.headerImages img:hover {
+    transform: scale(1.1) rotate(20deg);
+}
+
+.runningLine {
+    background-color: #D98E5A;
+    color: #2B1D16;
+    padding: 8px 0;
+    margin: 0;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.runningLine span {
+    display: inline-block;
+    animation: runningLine 15s linear infinite;
+}
+
+@keyframes runningLine {
+    from {
+        transform: translateX(100vw);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+/* ===== Main ===== */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+main h2 {
+    font-family: "Chelsea Market", system-ui;
+    font-size: 28px;
+    color: #2B1D16;
+    text-align: center;
+}
+
+main h3 {
+    color: #B5532E;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+.sectionIntro {
+    text-align: center;
+}
+
+.archiveImages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.archiveImages img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.4s ease;
+}
+
+.archiveImages img:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.lensCards {
+    display: flex;
+    gap: 20px;
+}
+
+.lensCard {
+    background-color: #E9D7C3;
+    border-radius: 15px;
+    padding: 20px;
+    width: 100%;
+}
+
+#aboutMe p {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* ===== Latest Roll page ===== */
+.latestImages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.latestImages img {
+    width: 420px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.4s ease;
+}
+
+.latestImages img:hover {
+    transform: scale(1.05);
+}
+
+/* ===== Aside ===== */
+aside {
+    max-width: 600px;
+    margin: 0 auto 60px;
+    background-color: #E9D7C3;
+    border-left: 5px solid #B5532E;
+    padding: 15px 20px;
+}
+
+aside h3 {
+    color: #B5532E;
+    margin-top: 0;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #2B1D16;
+    color: #F6EEE4;
+    padding: 30px 40px;
+}
+
+.footerTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #5C3A2E;
+    padding-bottom: 15px;
+}
+
+.footerLogo {
+    font-family: "Chelsea Market", system-ui;
+    font-size: 20px;
+}
+
+.footerSocial {
+    display: flex;
+    gap: 15px;
+}
+
+.footerSocial a {
+    color: #F6EEE4;
+    font-size: 20px;
+}
+
+.footerSocial a:hover {
+    color: #D98E5A;
+}
+
+.footerColumns {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+}
+
+.footerColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footerColumn h4 {
+    color: #D98E5A;
+    margin: 0 0 5px;
+}
+
+.footerColumn a {
+    color: #F6EEE4;
+    text-decoration: none;
+}
+
+.footerColumn a:hover {
+    color: #D98E5A;
+}
+
+.footerColumn input {
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+}
+
+.footerColumn button {
+    padding: 8px;
+    background-color: #B5532E;
+    color: #F6EEE4;
+    border: none;
+    border-radius: 8px;
+}
+
+.footerColumn button:hover {
+    background-color: #D98E5A;
+}
