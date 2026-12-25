@@ -1,0 +1,348 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+
+@font-face {
+    font-family: "BebasNeue";
+    src: url("../fonts/BebasNeue-Regular.ttf");
+}
+
+:root {
+    --bg-color: #14161C;
+    --card-color: #1F232D;
+    --text-color: #D9DCE3;
+    --accent-color: #F5B700;
+
+    --title-size: 48px;
+    --text-size: 17px;
+    --small-size: 14px;
+
+    --radius: 14px;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: "Manrope", sans-serif;
+    font-size: var(--text-size);
+    margin: 0;
+}
+
+h1, h2, h3, h4 {
+    font-family: "BebasNeue", sans-serif;
+    font-weight: normal;
+}
+
+h2 {
+    font-size: var(--title-size);
+    color: white;
+}
+
+h2::before {
+    content: "— ";
+    color: var(--accent-color);
+}
+
+h3 {
+    font-size: 26px;
+    color: var(--accent-color);
+    margin: 0 0 8px;
+}
+
+section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px 0;
+}
+
+.navBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    background-color: var(--card-color);
+}
+
+.logo {
+    font-family: "BebasNeue", sans-serif;
+    font-size: 30px;
+    color: var(--accent-color);
+    margin: 0;
+}
+
+.navLinks {
+    display: flex;
+    gap: 20px;
+}
+
+.navLinks a {
+    color: white;
+    text-decoration: none;
+    font-size: var(--small-size);
+    padding: 6px 12px;
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.navLinks a:hover {
+    background-color: var(--accent-color);
+}
+
+.slider {
+    position: relative;
+    height: 550px;
+    overflow: hidden;
+}
+
+.slides {
+    display: flex;
+    width: 400%;
+    height: 100%;
+    animation: slide 20s infinite;
+}
+
+.slides img {
+    width: 25%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes slide {
+    0%   { transform: translateX(0); }
+    20%  { transform: translateX(0); }
+    25%  { transform: translateX(-25%); }
+    45%  { transform: translateX(-25%); }
+    50%  { transform: translateX(-50%); }
+    70%  { transform: translateX(-50%); }
+    75%  { transform: translateX(-75%); }
+    95%  { transform: translateX(-75%); }
+    100% { transform: translateX(0); }
+}
+
+.sliderText {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.4);
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+    padding: 20px 40px;
+    border-radius: var(--radius);
+}
+
+.sliderText h1 {
+    font-size: 90px;
+    margin: 0;
+}
+
+.sliderText p {
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.intro::first-letter {
+    font-family: "BebasNeue", sans-serif;
+    font-size: 48px;
+    color: var(--accent-color);
+}
+
+.natives {
+    display: grid;
+    grid-template-areas: 'text image';
+    grid-template-columns: 3fr 2fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.nativesText {
+    grid-area: text;
+}
+
+.natives img {
+    grid-area: image;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: var(--radius);
+}
+
+.nativesText p::first-line {
+    color: white;
+    font-weight: bold;
+}
+
+.today p:last-child::after {
+    content: " That's New York.";
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+.boroughGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    gap: 12px;
+}
+
+.borough {
+    background-color: var(--card-color);
+    border-top: 4px solid var(--accent-color);
+    border-radius: var(--radius);
+    padding: 20px;
+}
+
+.borough p {
+    font-size: var(--small-size);
+    margin: 0;
+}
+
+.placesGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.placeBig {
+    grid-column: span 2;
+}
+
+.place {
+    background-color: var(--card-color);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.place img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.place:hover img {
+    transform: scale(1.08);
+}
+
+.placeText {
+    padding: 20px;
+}
+
+.placeText h3::after {
+    content: " ★";
+}
+
+.placeText p {
+    font-size: var(--small-size);
+    margin: 0;
+}
+
+.tip {
+    max-width: 700px;
+    margin: 60px auto;
+    background-color: var(--card-color);
+    border-left: 5px solid var(--accent-color);
+    padding: 20px;
+}
+
+.tip h3 {
+    margin-top: 0;
+}
+
+footer {
+    background-color: #0D0E12;
+    padding: 40px;
+}
+
+.footerTop {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footerColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footerColumn h4 {
+    font-size: 26px;
+    color: var(--accent-color);
+    margin: 0;
+}
+
+.footerColumn p {
+    font-size: var(--small-size);
+    margin: 0;
+}
+
+.footerColumn a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: var(--small-size);
+}
+
+.footerColumn a:hover {
+    color: var(--accent-color);
+}
+
+.newsletter {
+    display: flex;
+    gap: 8px;
+}
+
+.newsletter input {
+    background-color: var(--card-color);
+    color: var(--text-color);
+    border: 1px solid gray;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.newsletter input:focus {
+    border-color: var(--accent-color);
+    outline: none;
+}
+
+.newsletter button {
+    background-color: var(--accent-color);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-weight: bold;
+}
+
+.newsletter button:hover {
+    background-color: white;
+}
+
+.footerBottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 30px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid gray;
+}
+
+.footerBottom p {
+    font-size: var(--small-size);
+    margin: 0;
+}
+
+.social {
+    display: flex;
+    gap: 16px;
+}
+
+.social a {
+    color: var(--text-color);
+    font-size: 20px;
+}
+
+.social a:hover {
+    color: var(--accent-color);
+}
