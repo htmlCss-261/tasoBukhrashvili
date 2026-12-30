@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400..700&display=swap');
+
+:root {
+    --navy: #0f2258;
+    --green: #23a63a;
+    --blue: #2455c3;
+    --dark: #1d2238;
+    --gray: #737373;
+}
+
+body {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    color: var(--dark);
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 1050px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+
+.hero {
+    background-color: var(--navy);
+    color: white;
+    padding-bottom: 125px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+header a {
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.headerLeft {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+header .logo {
+    font-size: 24px;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+.headerRight {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.joinBtn {
+    background-color: var(--green);
+    padding: 18px 25px;
+    border-radius: 5px;
+}
+
+
+.heroContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 80px;
+}
+
+.heroSmall {
+    color: #6fd68a;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 48px;
+    line-height: 1.45;
+    margin: 30px 0;
+}
+
+.heroParagraph {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.heroButtons {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.heroButtons a {
+    padding: 17px 40px;
+    border: 1px solid var(--green);
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: transform 0.3s ease;
+}
+
+.heroButtons a:hover,
+.joinBtn:hover {
+    transform: scale(1.05);
+}
+
+.quoteBtn {
+    background-color: var(--green);
+    color: white;
+}
+
+.learnBtn {
+    color: var(--green);
+}
+
+.heroImages {
+    position: relative;
+    width: 540px;
+    height: 515px;
+}
+
+.heroImages img {
+    position: absolute;
+    top: 0;
+    border-radius: 20px;
+}
+
+.dentalImg {
+    left: 150px;
+    width: 390px;
+    height: 450px;
+}
+
+.microscopeImg {
+    left: 0;
+    width: 370px;
+    height: 515px;
+}
+
+
+.appointment,
+.doctors {
+    padding-top: 110px;
+    padding-bottom: 110px;
+}
+
+.smallTitle {
+    color: var(--green);
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+h2 {
+    font-size: 40px;
+    margin: 0 0 15px;
+}
+
+.sectionText {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+.services {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 70px;
+}
+
+.serviceCard {
+    width: 230px;
+    padding: 35px 40px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+#activeCard {
+    background-color: var(--green);
+    color: white;
+    padding-bottom: 45px;
+}
+
+.serviceIcon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+    height: 75px;
+    border-radius: 8px;
+    font-size: 30px;
+    color: var(--blue);
+}
+
+.iconLight {
+    background-color: #e3edfa;
+}
+
+.iconBlue {
+    background-color: #b9d2f5;
+}
+
+#activeCard .serviceIcon {
+    background-color: white;
+}
+
+.serviceCard h3 {
+    font-size: 16px;
+}
+
+.line {
+    width: 50px;
+    height: 2px;
+    background-color: #e74040;
+}
+
+#activeCard .line {
+    background-color: white;
+}
+
+.serviceCard p {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
